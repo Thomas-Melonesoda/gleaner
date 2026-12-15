@@ -71,7 +71,7 @@
               <ul class="feature-list">
                 <li><span lang="zh-CN"><b>浏览器扩展</b>：在 ChatGPT、Claude 网页上点一下，整段对话导入；可以只选其中几轮。</span><span lang="en"><b>Browser extension</b>: one click on ChatGPT or Claude imports the whole conversation, or just the turns you pick.</span></li>
                 <li><span lang="zh-CN"><b>Codex、Claude Code</b>：直接读这台电脑上的会话；或者在对话里说"存到拾穗"。</span><span lang="en"><b>Codex and Claude Code</b>: read sessions straight from this computer, or say “save to Gleaner” in the conversation.</span></li>
-                <li><span lang="zh-CN"><b>PDF 和图片</b>：拖进左栏。</span><span lang="en"><b>PDFs and images</b>: drag them in.</span></li>
+                <li><span lang="zh-CN"><b>文件</b>：PDF、Word、Markdown、Excel 和图片，拖进左栏。</span><span lang="en"><b>Files</b>: drag in PDFs, Word, Markdown, Excel and images.</span></li>
               </ul>
               <p data-reveal><span lang="zh-CN">每一轮都写明哪句是你问的、哪句是 AI 答的。</span><span lang="en">Every turn shows what you asked and what the AI answered.</span></p>
             </div>
@@ -124,9 +124,21 @@
               <span class="sr-only"><span lang="zh-CN">放大看：笔记区和备注区：选中一句加备注，右栏出现卡片，写下想法，再定位回那句话</span><span lang="en">Enlarge: Note and margin panes: comment on a sentence, a card appears in the margin, type a thought, then jump back to the sentence</span></span>
             </button>
           </article>
-          <article class="feature reveal" id="export">
+          <article class="feature reveal" id="ink">
             <div class="say">
               <p class="feature-n">4</p>
+              <h3><span lang="zh-CN">手写和画图</span><span lang="en">Handwriting and sketches</span></h3>
+              <p data-reveal><span lang="zh-CN">在笔记里打"/手写"，就多出一块可以写、可以画的地方，用鼠标或手写板都行。有钢笔、荧光笔、橡皮和套索；画完先停一下再松手，歪歪扭扭的圆和直线会变工整。读材料时选中一句话，也能直接手写批注。导出时手写一起带上。</span><span lang="en">Type “/handwriting” in a note to add an area you can write and draw in, with a mouse or a tablet. There is a pen, a highlighter, an eraser and a lasso; pause at the end of a stroke and a wobbly circle or line snaps into shape. You can also select a sentence in your material and comment on it by hand. Exports include your handwriting.</span></p>
+            </div>
+            <button class="shot" type="button">
+              <img lang="zh-CN" src="img/ink-zh.webp" width="1280" height="800" loading="lazy" alt="笔记里的手写区：点状背景上画着三个圈，里面写着 1、2、3，用红色箭头连起来，第三个圈下面有一道荧光笔">
+              <img lang="en" src="img/ink-en.webp" width="1280" height="800" loading="lazy" alt="A handwriting area in a note: three hand-drawn circles numbered 1, 2 and 3 on a dotted background, joined by red arrows, with a highlighter stroke under the third">
+              <span class="sr-only"><span lang="zh-CN">放大看</span><span lang="en">Enlarge</span></span>
+            </button>
+          </article>
+          <article class="feature reveal" id="export">
+            <div class="say">
+              <p class="feature-n">5</p>
               <h3><span lang="zh-CN">导出和打包</span><span lang="en">Export and pack</span></h3>
               <p data-reveal><span lang="zh-CN">导出成 PDF、Word 或 Markdown：备注变成文末注释或 Word 批注；摘录后带一个小编号，文末列出来源，能点回原对话。也可以把笔记、备注和用到的材料打包成一个学习笔记包，发给同学，对方用拾穗打开，内容一样，还能跳回原文。</span><span lang="en">Export to PDF, Word or Markdown: comments become endnotes or Word comments, each excerpt gets a small number, and the sources are listed at the end with links back to the conversations. Or pack notes, comments and their material into one study pack; a classmate opens it in Gleaner and gets the same notes, still linked to the originals.</span></p>
             </div>
@@ -193,11 +205,12 @@
         </p>
       </div>
       <div class="get-one" data-os="win-x64" id="get-win-x64">
-        <a class="btn" data-releases href="https://github.com/Thomas-Melonesoda/gleaner/releases/latest/download/Gleaner-Setup-x64.exe"><span lang="zh-CN">下载 Windows 版</span><span lang="en">Download for Windows</span></a>
+        <a class="btn" data-releases href="https://github.com/Thomas-Melonesoda/gleaner/releases/download/v0.5.0/Gleaner-Setup-x64.exe"><span lang="zh-CN">下载 Windows 版</span><span lang="en">Download for Windows</span></a>
         <p class="get-note">
           <span lang="zh-CN">适用于 Windows 10 和 11（64 位）。下载后双击安装，不需要管理员权限。如果出现"Windows 已保护你的电脑"，点"更多信息"，再点"仍要运行"。</span>
           <span lang="en">For Windows 10 and 11 (64-bit). Double-click to install; no administrator rights needed. If you see “Windows protected your PC”, click “More info”, then “Run anyway”.</span>
         </p>
+        <p class="get-note"><span lang="zh-CN">Windows 版目前是 0.5.0，新版本稍后提供。</span><span lang="en">The Windows version is currently 0.5.0; the new version will follow.</span></p>
       </div>
       <p class="get-other" data-get-other hidden><span lang="zh-CN">其他系统：</span><span lang="en">Other systems:</span></p>
     </div>

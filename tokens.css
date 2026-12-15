@@ -30,6 +30,16 @@
   --red: #97452F;                         /* 袖子：危险、出错 */
   --teal: #46665F;                        /* 围裙：成功、已连接 */
   --warn: #7A5527;                        /* 赭石：提醒 */
+  /* 远处的田（橄榄色，0.5 设计第 8 项）：笔记上的备注——文字下划线、选中的卡片、连线、"笔记"小标签。备注不再用头巾蓝 */
+  --field-far: #90825B;                   /* 平时的细下划线（装饰，不承载文字） */
+  --field-far-line: #857750;              /* 选中时的下划线、卡片边框、连线（非文字 ≥ 3:1） */
+  --field-far-ink: #6E6343;               /* 小标签的字（≥ 4.5:1） */
+  --field-far-wash: rgba(144, 130, 91, 0.14);
+  --field-far-wash-strong: rgba(144, 130, 91, 0.26);
+  /* 麦垛阴影（灰绿，0.5 设计第 2 项）：来源上的备注——来源里原话的细下划线、选中时的淡底色、"来源"小标签。不画虚线 */
+  --stack-shade: #7C7D58;                 /* 下划线、卡片边框（非文字 ≥ 3:1） */
+  --stack-shade-ink: #5E6040;             /* 小标签的字（≥ 4.5:1） */
+  --stack-shade-wash: rgba(124, 125, 88, 0.20);
 
   --hover: rgba(42, 36, 29, 0.05);
   --select: rgba(54, 90, 128, 0.10);
@@ -224,6 +234,14 @@
     --blue: #93B2D2;
     --red: #DE8F7B;
     --teal: #90B3A9;
+    --field-far: #A89A70;
+    --field-far-line: #BDAF85;
+    --field-far-ink: #C9BB90;
+    --field-far-wash: rgba(168, 154, 112, 0.16);
+    --field-far-wash-strong: rgba(168, 154, 112, 0.30);
+    --stack-shade: #9C9D76;
+    --stack-shade-ink: #BABB92;
+    --stack-shade-wash: rgba(156, 157, 118, 0.26);
     --warn: #D4A26A;
     --hover: rgba(234, 225, 208, 0.05);
     --select: rgba(147, 178, 210, 0.12);
